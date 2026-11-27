@@ -41,7 +41,7 @@ submissions aligned with the scope.
 
 Deadline: December 31, 2026
 
-Submission link: via Springer, TBA
+Submission link: via [Springer](https://link.springer.com/collections/bhgdidaibi)
 
 # Guest editor list:
 
