@@ -59,7 +59,6 @@ repo](https://github.com/ause-journal/ause-journal.github.io)
 
 |due | title |   guest editors| contact|
 |----|------|------------------|-----------------|
-| Nov'1 2026 | [Special Issue for Low-Code Development - Architecture, Design, and Modeling](26LArc.md) | Thiago Rocha Silva et al. | thiago@mmmi.sdu.dk | 
 | Dec'31 2026 | [SI for FSE-LLMTrust 2026](26llmtrust.md) | Sumon Biswas | sumon@case.edu|
 |Jan'7 2027| [SI for Internetware 2026](26internetware.md)|Xiaoning Du|Xiaoning.Du@monash.edu|
 |Jan'30 2027| [Special Issue for SBSE 2026](26ssbse.md)|Wesley K. G. Assunção|wguezas@ncsu.edu| 
