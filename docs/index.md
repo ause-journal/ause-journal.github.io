@@ -59,7 +59,6 @@ repo](https://github.com/ause-journal/ause-journal.github.io)
 
 |due | title |   guest editors| contact|
 |----|------|------------------|-----------------|
-| Oct'1 2026 | [Intelligent Techniques for Automated Code Review and Software Quality Evaluation](https://ause-journal.github.io/26ITACRSQE.html) | Nan Li et al. | linan10@sxu.edu.cn |
 | Nov'1 2026 | [Special Issue for Low-Code Development - Architecture, Design, and Modeling](26LArc.md) | Thiago Rocha Silva et al. | thiago@mmmi.sdu.dk | 
 | Dec'31 2026 | [SI for FSE-LLMTrust 2026](26llmtrust.md) | Sumon Biswas | sumon@case.edu|
 |Jan'7 2027| [SI for Internetware 2026](26internetware.md)|Xiaoning Du|Xiaoning.Du@monash.edu|
